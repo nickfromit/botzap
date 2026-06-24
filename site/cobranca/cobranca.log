@@ -1,0 +1,1360 @@
+=== Tucanet WhatsApp Runner — 2026-05-03T21:39:01 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO
+    ! Erro MP: 400 Client Error: Bad Request for url: https://api.mercadopago.com/v1/payments
+      [MP] gerou=FALHOU
+    ✓ Christian (559991629719)
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+=== Tucanet WhatsApp Runner — 2026-05-03T21:43:02 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO
+      [MP] gerou=SIM id=157555731880
+      💰 Pagamento MP: 157555731880
+    ✓ Christian (559991629719)
+      ! Falha QR: 400 Client Error: Bad Request for url: http://192.3.204.110:8080/chat/send/image
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+=== Tucanet WhatsApp Runner — 2026-05-03T22:00:02 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=NAO
+      [MP] gerou=SIM id=157558387398
+      💰 Pagamento MP: 157558387398
+    ✓ VIVO500GBEliane2131 (555499192131)
+      ! Falha QR: 400 Client Error: Bad Request for url: http://192.3.204.110:8080/chat/send/image
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=OK
+=== Tucanet WhatsApp Runner — 2026-05-03T23:15:02 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=OK
+      [MP] pendente=SIM id=157558387398
+      💰 Pagamento MP: 157558387398
+    ✓ Eliane (555499192131)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=OK
+=== Tucanet WhatsApp Runner — 2026-05-04T23:15:01 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=65.0 token=OK
+      [MP] pendente=NAO
+      [MP] gerou=SIM id=157730328324
+      💰 Pagamento MP: 157730328324
+    ✓ Christian (559991629719)
+      📷 QR enviado
+
+→ Template #78 'teste 7 dias' (tipo=days_before)
+  destinatários: 0
+
+=== Resumo: enviados=1  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-05T00:00:02 ===
+Clientes carregados: 93
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=156967563969
+      💰 Pagamento MP: 156967563969
+    ✓ VC4040 (5519998414040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=156967905729
+      💰 Pagamento MP: 156967905729
+    ✓ TIM3106 (557391223106)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157736806738
+      💰 Pagamento MP: 157736806738
+    ✓ VT2016 (5511989882016)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157737118620
+      💰 Pagamento MP: 157737118620
+    ✓ IPTV984057350Wesley5836 (5511942665836)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157737062756
+      💰 Pagamento MP: 157737062756
+    ✓ Ramon (5521964098520)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=35.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157737428624
+      💰 Pagamento MP: 157737428624
+    ✓ Filipe (558188473848)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157737118882
+      💰 Pagamento MP: 157737118882
+    ✓ Washington (553197212325)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157738346308
+      💰 Pagamento MP: 157738346308
+    ✓ Jonatas (5511984728889)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 0
+
+=== Resumo: enviados=8  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-05T12:00:02 ===
+Clientes carregados: 93
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=SIM id=156967563969
+      💰 Pagamento MP: 156967563969
+    ✓ VC4040 (5519998414040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=SIM id=156967905729
+      💰 Pagamento MP: 156967905729
+    ✓ TIM3106 (557391223106)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=SIM id=157736806738
+      💰 Pagamento MP: 157736806738
+    ✓ VT2016 (5511989882016)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=SIM id=157737118620
+      💰 Pagamento MP: 157737118620
+    ✓ Wesley (5511942665836)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=OK
+      [MP] pendente=SIM id=157737062756
+      💰 Pagamento MP: 157737062756
+    ✓ Ramon (5521964098520)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=35.0 token=OK
+      [MP] pendente=SIM id=157737428624
+      💰 Pagamento MP: 157737428624
+    ✓ Filipe (558188473848)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=OK
+      [MP] pendente=SIM id=157737118882
+      💰 Pagamento MP: 157737118882
+    ✓ Washington (553197212325)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=SIM id=157738346308
+      💰 Pagamento MP: 157738346308
+    ✓ Jonatas (5511984728889)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 0
+
+=== Resumo: enviados=8  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-06T12:00:01 ===
+Clientes carregados: 93
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157957412740
+      💰 Pagamento MP: 157957412740
+    ✓ Raysa (5522999203040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157958456282
+      💰 Pagamento MP: 157958456282
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157958704210
+      💰 Pagamento MP: 157958704210
+    ✓ Jarbas (5514997159407)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157957576998
+      💰 Pagamento MP: 157957576998
+    ✓ Raquel (553195665057)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=OK
+      [MP] pendente=SIM id=157737118882
+      💰 Pagamento MP: 157737118882
+    ✓ Washington (553197212325)
+      📷 QR enviado
+
+=== Resumo: enviados=5  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-07T12:00:02 ===
+Clientes carregados: 94
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158128974670
+      💰 Pagamento MP: 158128974670
+    ✓ Christian (559991629719)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158127951662
+      💰 Pagamento MP: 158127951662
+    ✓ Eliane (555499192131)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158127951742
+      💰 Pagamento MP: 158127951742
+    ✓ Reinaldo (556696331559)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158128217676
+      💰 Pagamento MP: 158128217676
+    ✓ ateste nicolas2 (556282543302)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=OK
+      [MP] pendente=SIM id=157737062756
+      💰 Pagamento MP: 157737062756
+    ✓ Ramon (5521964098520)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=35.0 token=OK
+      [MP] pendente=SIM id=157737428624
+      💰 Pagamento MP: 157737428624
+    ✓ Filipe (558188473848)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=SIM id=157958704210
+      💰 Pagamento MP: 157958704210
+    ✓ Jarbas (5514997159407)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=SIM id=157957576998
+      💰 Pagamento MP: 157957576998
+    ✓ Raquel (553195665057)
+      📷 QR enviado
+
+=== Resumo: enviados=8  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-08T12:00:02 ===
+Clientes carregados: 94
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=197.0 token=OK
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158297052740
+      💰 Pagamento MP: 158297052740
+    ✓ Lincoln (5521988404007)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=OK
+      [MP] pendente=SIM id=157957412740
+      💰 Pagamento MP: 157957412740
+    ✓ Raysa (5522999203040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=OK
+      [MP] pendente=SIM id=157958456282
+      💰 Pagamento MP: 157958456282
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=35.0 token=OK
+      [MP] pendente=SIM id=157737428624
+      💰 Pagamento MP: 157737428624
+    ✓ Filipe (558188473848)
+      📷 QR enviado
+
+=== Resumo: enviados=4  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-09T12:00:01 ===
+Clientes carregados: 94
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157697369445
+      💰 Pagamento MP: 157697369445
+    ✓ Alberto (553799074867)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=156967563969
+      💰 Pagamento MP: 156967563969
+    ✓ VC4040 (5519998414040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=156967905729
+      💰 Pagamento MP: 156967905729
+    ✓ TIM3106 (557391223106)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=157736806738
+      💰 Pagamento MP: 157736806738
+    ✓ VT2016 (5511989882016)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=VAZIO
+      [MP] pendente=SIM id=158128974670
+      💰 Pagamento MP: 158128974670
+    ✓ Christian (559991629719)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=157697657785
+      💰 Pagamento MP: 157697657785
+    ✓ Eliane (555499192131)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=157957412740
+      💰 Pagamento MP: 157957412740
+    ✓ Raysa (5522999203040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=157958456282
+      💰 Pagamento MP: 157958456282
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+=== Resumo: enviados=8  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-10T12:00:02 ===
+Hoje é feriado: Dia das Mães (slug=dia-das-maes)
+Clientes carregados: 94
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=VAZIO
+      [MP] pendente=SIM id=158128974670
+      💰 Pagamento MP: 158128974670
+    ✓ Christian (559991629719)
+      📷 QR enviado
+
+=== Resumo: enviados=1  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-11T12:00:02 ===
+Clientes carregados: 94
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=156967563969
+      💰 Pagamento MP: 156967563969
+    ✓ VC4040 (5519998414040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=156967905729
+      💰 Pagamento MP: 156967905729
+    ✓ TIM3106 (557391223106)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=157736806738
+      💰 Pagamento MP: 157736806738
+=== Tucanet WhatsApp Runner — 2026-05-12T12:00:02 ===
+Clientes carregados: 86
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158146064789
+      💰 Pagamento MP: 158146064789
+    ✓ Odair (5517997287587)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=197.0 token=VAZIO
+      [MP] pendente=SIM id=158297052740
+      💰 Pagamento MP: 158297052740
+    ✓ Lincoln (5521988404007)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158919926308
+      💰 Pagamento MP: 158919926308
+    ✓ Jose (5519998414040)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158918087696
+      💰 Pagamento MP: 158918087696
+    ✓ Vani (557391223106)
+      📷 QR enviado
+
+=== Resumo: enviados=4  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-13T12:00:02 ===
+Clientes carregados: 87
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159075268946
+      💰 Pagamento MP: 159075268946
+    ✓ VIVOINFGB87981053018Mario (558781053018)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=200.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158302418607
+      💰 Pagamento MP: 158302418607
+=== Tucanet WhatsApp Runner — 2026-05-14T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158457578489
+      💰 Pagamento MP: 158457578489
+    ✓ VC1067 (557996641067)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=65.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159230461374
+      💰 Pagamento MP: 159230461374
+=== Tucanet WhatsApp Runner — 2026-05-15T12:00:01 ===
+Clientes carregados: 89
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158613507279
+      💰 Pagamento MP: 158613507279
+    ✓ Davi1014 (5514996391014)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158612673979
+      💰 Pagamento MP: 158612673979
+    ✓ TIM6598 (5521990506598)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158612785899
+      💰 Pagamento MP: 158612785899
+    ✓ Marcio (11947357928)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=SIM id=157697369445
+      💰 Pagamento MP: 157697369445
+    ✓ Alberto (553799074867)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=197.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159388203742
+      💰 Pagamento MP: 159388203742
+    ✓ Lincoln (5521988404007)
+      📷 QR enviado
+
+=== Resumo: enviados=5  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-16T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159554342198
+      💰 Pagamento MP: 159554342198
+    ✓ Leonardo (5511919300712)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159553698744
+      💰 Pagamento MP: 159553698744
+    ✓ Leonardo (556284482878)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=158778854231
+      💰 Pagamento MP: 158778854231
+    ✓ IPTV354239974PL (558199060189)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 0
+
+=== Resumo: enviados=3  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-17T12:00:01 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159698877152
+      💰 Pagamento MP: 159698877152
+=== Tucanet WhatsApp Runner — 2026-05-18T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=158457578489
+      💰 Pagamento MP: 158457578489
+    ✓ VC1067 (557996641067)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=65.0 token=VAZIO
+      [MP] pendente=SIM id=159230461374
+      💰 Pagamento MP: 159230461374
+=== Tucanet WhatsApp Runner — 2026-05-19T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159199086349
+      💰 Pagamento MP: 159199086349
+    ✓ Marcos (5517997255358)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159196739847
+      💰 Pagamento MP: 159196739847
+    ✓ Reinaldo4927 (5527999634927)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159977442176
+      💰 Pagamento MP: 159977442176
+    ✓ Eliabe (5521989711186)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159977100448
+      💰 Pagamento MP: 159977100448
+=== Tucanet WhatsApp Runner — 2026-05-20T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=159554342198
+      💰 Pagamento MP: 159554342198
+    ✓ Leonardo (5511919300712)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=158778854231
+      💰 Pagamento MP: 158778854231
+    ✓ IPTV354239974PL (558199060189)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=158457578489
+      💰 Pagamento MP: 158457578489
+    ✓ VC1067 (557996641067)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=65.0 token=VAZIO
+      [MP] pendente=SIM id=159230461374
+      💰 Pagamento MP: 159230461374
+=== Tucanet WhatsApp Runner — 2026-05-21T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=SIM id=159698877152
+      💰 Pagamento MP: 159698877152
+=== Tucanet WhatsApp Runner — 2026-05-22T12:00:01 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159714311127
+      💰 Pagamento MP: 159714311127
+    ✓ Odair (5517997287587)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=159554342198
+      💰 Pagamento MP: 159554342198
+    ✓ Leonardo (5511919300712)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=158778854231
+      💰 Pagamento MP: 158778854231
+    ✓ IPTV354239974PL (558199060189)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159713539871
+      💰 Pagamento MP: 159713539871
+    ✓ Davi1014 (5514996391014)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159713747873
+      💰 Pagamento MP: 159713747873
+    ✓ TIM6598 (5521990506598)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=159713909929
+      💰 Pagamento MP: 159713909929
+    ✓ Marcio (11947357928)
+      📷 QR enviado
+
+=== Resumo: enviados=6  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-23T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=159196739847
+      💰 Pagamento MP: 159196739847
+    ✓ Reinaldo4927 (5527999634927)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=159977442176
+      💰 Pagamento MP: 159977442176
+    ✓ Eliabe (5521989711186)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=159977100448
+      💰 Pagamento MP: 159977100448
+=== Tucanet WhatsApp Runner — 2026-05-24T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=SIM id=159698877152
+      💰 Pagamento MP: 159698877152
+=== Tucanet WhatsApp Runner — 2026-05-25T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=159977442176
+      💰 Pagamento MP: 159977442176
+    ✓ Eliabe (5521989711186)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=159977100448
+      💰 Pagamento MP: 159977100448
+=== Tucanet WhatsApp Runner — 2026-05-26T12:00:03 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161046580600
+      💰 Pagamento MP: 161046580600
+    ✓ Leonardo (556284482878)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=159714311127
+      💰 Pagamento MP: 159714311127
+    ✓ Odair (5517997287587)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161046181066
+      💰 Pagamento MP: 161046181066
+    ✓ Eliabe (5521989711186)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161045945354
+      💰 Pagamento MP: 161045945354
+    ✓ Luan (5511949172867)
+      📷 QR enviado
+
+=== Resumo: enviados=4  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-27T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=160407222407
+      💰 Pagamento MP: 160407222407
+    ✓ Julio (5511946855556)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=160407188521
+      💰 Pagamento MP: 160407188521
+    ✓ Nirlan (556499357457)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=45.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=160406652925
+      💰 Pagamento MP: 160406652925
+=== Tucanet WhatsApp Runner — 2026-05-28T12:00:02 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=45.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=160554107177
+      💰 Pagamento MP: 160554107177
+    ✓ Adilson (556293640453)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=160554534939
+      💰 Pagamento MP: 160554534939
+    ✓ Lucas (557398676147)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=160553717557
+      💰 Pagamento MP: 160553717557
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 0
+
+=== Resumo: enviados=3  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-29T12:00:02 ===
+Clientes carregados: 90
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=FALHOU
+=== Tucanet WhatsApp Runner — 2026-05-30T12:00:02 ===
+Clientes carregados: 89
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161664237848
+      💰 Pagamento MP: 161664237848
+    ✓ Jonatas (5511984728889)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161046580600
+      💰 Pagamento MP: 161046580600
+    ✓ Leonardo (556284482878)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 0
+
+=== Resumo: enviados=2  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-05-31T12:00:02 ===
+Clientes carregados: 89
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161024955133
+      💰 Pagamento MP: 161024955133
+    ✓ Sidney (5513991238188)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161024955209
+      💰 Pagamento MP: 161024955209
+    ✓ Jarbas (5514997159407)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=65.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161025544493
+      💰 Pagamento MP: 161025544493
+    ✓ Andreza (5511937641499)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161817129120
+      💰 Pagamento MP: 161817129120
+=== Tucanet WhatsApp Runner — 2026-06-01T12:00:02 ===
+Clientes carregados: 89
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161945046448
+      💰 Pagamento MP: 161945046448
+    ✓ Ramon (5521964098520)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=35.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161945126524
+      💰 Pagamento MP: 161945126524
+    ✓ Filipe (558188473848)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=45.0 token=VAZIO
+      [MP] pendente=SIM id=160554107177
+      💰 Pagamento MP: 160554107177
+    ✓ Adilson (556293640453)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=160554534939
+      💰 Pagamento MP: 160554534939
+    ✓ Lucas (557398676147)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=160553717557
+      💰 Pagamento MP: 160553717557
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161046580600
+      💰 Pagamento MP: 161046580600
+    ✓ Leonardo (556284482878)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 0
+
+=== Resumo: enviados=6  falhas=0  pulados(dedup)=0 ===
+=== Tucanet WhatsApp Runner — 2026-06-02T12:00:02 ===
+Clientes carregados: 89
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161333804815
+      💰 Pagamento MP: 161333804815
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161333736947
+      💰 Pagamento MP: 161333736947
+=== Tucanet WhatsApp Runner — 2026-06-03T12:00:02 ===
+Clientes carregados: 89
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=40.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=162286819096
+      💰 Pagamento MP: 162286819096
+    ✓ Christian (559991629719)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161491068935
+      💰 Pagamento MP: 161491068935
+    ✓ Eliane (555499192131)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=161664237848
+      💰 Pagamento MP: 161664237848
+    ✓ Jonatas (5511984728889)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=45.0 token=VAZIO
+      [MP] pendente=SIM id=160554107177
+      💰 Pagamento MP: 160554107177
+    ✓ Adilson (556293640453)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=160554534939
+      💰 Pagamento MP: 160554534939
+    ✓ Lucas (557398676147)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=160553717557
+      💰 Pagamento MP: 160553717557
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=162289382406
+      💰 Pagamento MP: 162289382406
+    ✓ Julio (5511946855556)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161492162845
+      💰 Pagamento MP: 161492162845
+    ✓ Nirlan (556499357457)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=45.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=162289382502
+      💰 Pagamento MP: 162289382502
+=== Tucanet WhatsApp Runner — 2026-06-04T12:00:02 ===
+Hoje é feriado: Corpus Christi (slug=corpus-christi)
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161656276511
+      💰 Pagamento MP: 161656276511
+=== Tucanet WhatsApp Runner — 2026-06-05T12:00:01 ===
+Clientes carregados: 88
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 4
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161814866943
+      💰 Pagamento MP: 161814866943
+    ✓ Nilton (5517996703888)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161815958547
+      💰 Pagamento MP: 161815958547
+    ✓ Vani (557391223106)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161815938585
+      💰 Pagamento MP: 161815938585
+    ✓ VT2016 (5511989882016)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=161813769557
+      💰 Pagamento MP: 161813769557
+    ✓ Wesley (5511942665836)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=VAZIO
+      [MP] pendente=SIM id=161945046448
+      💰 Pagamento MP: 161945046448
+    ✓ Ramon (5521964098520)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=35.0 token=VAZIO
+      [MP] pendente=SIM id=161945126524
+      💰 Pagamento MP: 161945126524
+    ✓ Filipe (558188473848)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=161664237848
+      💰 Pagamento MP: 161664237848
+    ✓ Jonatas (5511984728889)
+      📷 QR enviado
+
+→ Template #4 'Dia do vencimento' (tipo=due_date)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161333736947
+      💰 Pagamento MP: 161333736947
+=== Tucanet WhatsApp Runner — 2026-06-06T12:00:02 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 0
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161333804815
+      💰 Pagamento MP: 161333804815
+    ✓ Danilo (5519997870416)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161024955209
+      💰 Pagamento MP: 161024955209
+    ✓ Jarbas (5514997159407)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=65.0 token=VAZIO
+      [MP] pendente=SIM id=161025544493
+      💰 Pagamento MP: 161025544493
+    ✓ Andreza (5511937641499)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161817129120
+      💰 Pagamento MP: 161817129120
+=== Tucanet WhatsApp Runner — 2026-06-07T12:00:02 ===
+Clientes carregados: 91
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=162956426194
+      💰 Pagamento MP: 162956426194
+=== Tucanet WhatsApp Runner — 2026-06-08T12:00:03 ===
+Clientes carregados: 92
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=197.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=163085576706
+      💰 Pagamento MP: 163085576706
+    ✓ Lincoln (5521988404007)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=30.0 token=VAZIO
+      [MP] pendente=SIM id=161656276511
+      💰 Pagamento MP: 161656276511
+=== Tucanet WhatsApp Runner — 2026-06-13T13:41:40 ===
+Clientes carregados: 94
+
+→ Template #1 '7 dias antes do vencimento' (tipo=days_before)
+  destinatários: 2
+      [MP] gera_mp=True
+      [MP] valor=150.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=163929459010
+      💰 Pagamento MP: 163929459010
+    ✓ Mario (558781053018)
+      📷 QR enviado
+      [MP] gera_mp=True
+      [MP] valor=121.5 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=163929075322
+      💰 Pagamento MP: 163929075322
+    ✓ Andreza (5511937641499)
+      📷 QR enviado
+
+→ Template #2 '3 dias antes do vencimento' (tipo=days_before)
+  destinatários: 1
+      [MP] gera_mp=True
+      [MP] valor=130.0 token=VAZIO
+      [MP] pendente=NAO (valor diferente ou inexistente)
+      [MP] gerou=SIM id=163928379790
+      💰 Pagamento MP: 163928379790
+    ✓ Alberto (553799074867)
+      📷 QR enviado
+
+→ Template #3 '1 dia antes do vencimento' (tipo=days_before)
+  destinatários: 3
+      [MP] gera_mp=True
+      [MP] valor=25.0 token=VAZIO
+      [MP] pendente=SIM id=162956426194
+      💰 Pagamento MP: 162956426194
